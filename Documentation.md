@@ -21,9 +21,9 @@ To configure your settings, open your WooCommerce Accounts Settings by going to 
 
 ## Configuration & Settings ##
 
-Right away, you can set your Strength Requirement on a scale from 1 to 5, where 1 allows for any password and 5 requires a very strong password. Please read [How Password Strength is Determined](https://github.com/DanielSantoro/wc-password-strength-settings/wiki/How-Password-Strength-is-Determined) to understand how it's graded and see some examples of passwords for each level. Level 4 is the default WooCommerce value.
+Right away, you can set your **Strength Requirement** on a scale from 1 to 5, where 1 allows for any password and 5 requires a very strong password. Please read [How Password Strength is Determined](https://github.com/DanielSantoro/wc-password-strength-settings/wiki/How-Password-Strength-is-Determined) to understand how it's graded and see some examples of passwords for each level. Level 4 is the default WooCommerce value.
 
-The next ten fields are five pairs, each asking for a Message and Text Color. The text entered in that field is what will display under the password field, paired with the text color for that level. You can have a different color for each level or leave them blank which will default to the built-in WooCommerce messaging. _Note that_ `- Please enter a stronger password.` _will be added after messages that don't meet the minimum strength._
+The next ten fields are five pairs, each asking for a **Level Message** and **Text Color**. The text entered in that field is what will display under the password field, paired with the text color for that level. You can have a different color for each level or leave them blank which will default to the built-in WooCommerce messaging. _Note that_ `- Please enter a stronger password.` _will be added after messages that don't meet the minimum strength._
 
 **Password Hint Text** changes the messaging that comes up when the password doesn't meet minimum requirements. By default, WooCommerce displays:
 
