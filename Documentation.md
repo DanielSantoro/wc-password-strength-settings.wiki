@@ -1,0 +1,1 @@
+This will be the new home for the WC Password Strength Settings Documentation.
