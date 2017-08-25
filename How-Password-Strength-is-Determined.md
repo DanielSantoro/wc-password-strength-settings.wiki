@@ -31,28 +31,29 @@ Basically, they're rated based on how many bits of entropy are created, and ther
 In the WC Password Strength Settings plugin, password strength is rated from 1 to 4. Some sample passwords for each level:
 
 * Level 1
- * `zxcvbn`
- * `P@S$w0rD`
- * `abc123!`
+    * `zxcvbn`
+    * `P@S$w0rD`
+    * `abc123!`
 * Level 2
- * `qwER43@!`
- * `Tr0ub4dour&3`
- * `my password!`
+    * `qwER43@!`
+    * `Tr0ub4dour&3`
+    * `my password!`
 * Level 3
- * `mypassword123!`
- * `Star Wars`
- * `Weird, huh?`
+    * `mypassword123!`
+    * `Star Wars`
+    * `Weird, huh?`
 * Level 4
- * `correcthorsebatterystaple`
- * `alpha bravo charlie delta`
- * `woocommerce is the best`
+    * `correcthorsebatterystaple`
+    * `alpha bravo charlie delta`
+    * `woocommerce is the best`
 
 It should be noted there is also a "Level 0" meaning little to no protection at all. Example passwords in this category are:
 
-* `password`
-* `qwerty`
-* `1234567890`
-* `monkey`
+* Level 0
+    * `password`
+    * `qwerty`
+    * `1234567890`
+    * `monkey`
 
 Interesting how some of the harder ones to remember are the weakest, isn't it? **It should be noted that I wouldn't recommend ANY of the passwords listed here, as they've been used as examples for passwords across the internet and have likely been added to brute force algorithms.**
 
@@ -75,6 +76,7 @@ Let's say you use you really like kittens. Who doesn't? They're furry, they're s
 `i love kittens!` ranks at 4/4. at 10 guesses per second it would still take centuries, and even an offline attack of 10,000 guesses per second, it will take _eight years_ for a computer to guess it. 
 
 Of course, if someone really knows you love kittens, this isn't the best password, but it emphasizes how a random brute-force attack can be stopped.
+
 -----
 
 Turning weak passwords into strong ones still has a flaw - it starts off weak. Instead, as mentioned in the xkcd comic, we can use a trick to create a password that is easy for us to remember but hard for both people and computers to guess.
@@ -99,6 +101,7 @@ On my desk, I have a jar of pens and markers. The closest one to me is a red Sha
 Since there aren't any weird characters, numbers, etc. it's easy to remember and very secure. The only problem with this method is that some sites still require a special character, number, and capitalized letter, so we could use
 
 `R2 cooler patio!` and `R3d pen in the jar!` just to satisfy their requirements.
+
 -----
 
 ## What are some general password tips? ##
