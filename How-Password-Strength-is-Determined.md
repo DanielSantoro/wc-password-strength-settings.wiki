@@ -57,6 +57,10 @@ It should be noted there is also a "Level 0" meaning little to no protection at 
 
 Interesting how some of the harder ones to remember are the weakest, isn't it? **It should be noted that I wouldn't recommend ANY of the passwords listed here, as they've been used as examples for passwords across the internet and have likely been added to brute force algorithms.**
 
+Surprisingly, `12345` is a _really_ common password. Don't use that.
+
+https://www.youtube.com/watch?v=a6iW-8xPw3k&t=
+
 ## How do I make a strong password? ##
 There are plenty of tricks on how to make a strong password, but let's kick off with an example. Below, we'll walk through how to turn a weak password into a strong one.
 
