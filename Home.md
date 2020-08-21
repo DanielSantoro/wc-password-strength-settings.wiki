@@ -8,10 +8,10 @@ The plugin is built on top of the `zxcvbn` library originally written by Dropbox
 
 ## Minimum Requirements ##
 
-This plugin was built and tested using the following versions (as of release 2.0.0):
+This plugin was built and tested using the following versions (as of release 2.2.0):
 
-* WordPress version 4.8.1
-* WooCommerce version 3.1.2
+* WordPress version 5.5.0
+* WooCommerce version 4.4.1
 
 It may certainly work with older versions of both, but for best results ensure that your software is up-to-date.
 
