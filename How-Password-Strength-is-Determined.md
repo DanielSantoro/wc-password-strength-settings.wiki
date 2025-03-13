@@ -121,4 +121,4 @@ The best tip, though? Invest in a Password Manager. I love [1Password](https://1
 ## How can I find my password strength? ##
 There's a really great tool by Dropbox using this very `zxcvbn` calculator! It tells you how long it would take to guess, when it can it will tell you weak points, and it's also kind of fun.
 
-[zxcvbn Demo & Calculator](https://dl.dropboxusercontent.com/u/209/zxcvbn/test/index.html)
+[zxcvbn Demo & Calculator](https://lowe.github.io/tryzxcvbn/)
